@@ -33,6 +33,10 @@ const getTechIcon = (tech) => {
   const t = tech.toLowerCase();
   const icon = (Icon) => <Icon className={TECH_ICON_CLASS} />;
 
+  if (t.includes("payway"))
+    return (
+      <img src="/logos/payway.svg" alt="" className={TECH_ICON_CLASS} />
+    );
   if (t.includes("next")) return icon(SiNextdotjs);
   if (t.includes("nest")) return icon(SiNestjs);
   if (t.includes("fastapi")) return icon(SiFastapi);
@@ -89,10 +93,12 @@ const Projects = () => {
         "Node.js + Express + TypeScript",
         "Prisma ORM",
         "PostgreSQL (Neon)",
+        "GitHub Actions",
+        "ABA PayWay",
       ],
       year: "2025",
       github: "https://github.com/pisethSe/e-commerce-skincare",
-      url: "skincare-ecommerce.demo",
+      url: "https://calesta.vercel.app/",
       image: "/projects/e-commerce-skincare.png",
       accent: "from-rose-500 to-pink-600",
     },
